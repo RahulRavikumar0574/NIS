@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Logs
+*.log
+
+# Keys
+*.pem
+
+# Dataset
+data/CERT/*.csv
+
+# Node
+node_modules/
+
+# Vite
+dist/

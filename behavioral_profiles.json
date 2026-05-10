@@ -1,0 +1,549 @@
+{
+  "profiles": [
+    {
+      "user_id": "a19a1e592b3bfcba387f50891a1ec3642eb80560c42cae8e0566fa1da350f293",
+      "created_at": "2026-04-10T16:03:11.611308+00:00",
+      "last_updated": "2026-04-10T16:05:14.273818+00:00",
+      "access_frequency_stats": {
+        "mean": 1.9655172413793103,
+        "std": 0.8898957172802716,
+        "min": 1.0,
+        "max": 4.0
+      },
+      "resource_diversity_stats": {
+        "mean": 1.9137931034482758,
+        "std": 0.8766016426818042,
+        "min": 1.0,
+        "max": 4.0
+      },
+      "resource_entropy_stats": {
+        "mean": 0.7805375720007188,
+        "std": 0.6693260328381472,
+        "min": 0.0,
+        "max": 2.0
+      },
+      "privilege_drift_stats": {
+        "mean": 0.034482758620689655,
+        "std": 0.18246560765962697,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "typical_resources": [
+        "09:46",
+        "10:22",
+        "09:43",
+        "09:54",
+        "09:51",
+        "08:55",
+        "08:26",
+        "10:49",
+        "08:01",
+        "09:14"
+      ],
+      "typical_actions": [
+        "FILE_WRITE",
+        "LOGOFF",
+        "LOGIN",
+        "FILE_OPEN"
+      ],
+      "typical_hours": [
+        8,
+        9,
+        10
+      ],
+      "sample_count": 58
+    },
+    {
+      "user_id": "0b9794d2e3ccc1dfbcf6550c969d586996207430679456c85c1987d4dc38ab6c",
+      "created_at": "2026-04-10T16:03:11.613871+00:00",
+      "last_updated": "2026-04-10T16:05:14.274291+00:00",
+      "access_frequency_stats": {
+        "mean": 1.9508196721311475,
+        "std": 0.8381523299124076,
+        "min": 1.0,
+        "max": 4.0
+      },
+      "resource_diversity_stats": {
+        "mean": 1.8032786885245902,
+        "std": 0.7643634902868699,
+        "min": 1.0,
+        "max": 4.0
+      },
+      "resource_entropy_stats": {
+        "mean": 0.7094704236982456,
+        "std": 0.6182960025185926,
+        "min": 0.0,
+        "max": 2.0
+      },
+      "privilege_drift_stats": {
+        "mean": 0.03278688524590164,
+        "std": 0.17807836870820026,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "typical_resources": [
+        "08:46",
+        "09:30",
+        "10:50",
+        "09:33",
+        "10:57",
+        "11:36",
+        "11:49",
+        "09:12",
+        "08:10",
+        "09:20"
+      ],
+      "typical_actions": [
+        "FILE_WRITE",
+        "LOGOFF",
+        "LOGIN",
+        "FILE_OPEN"
+      ],
+      "typical_hours": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "sample_count": 61
+    },
+    {
+      "user_id": "fedaf358a26c068782acea67f07a630e44fa1b873e69724e05de9bb72cf434cb",
+      "created_at": "2026-04-10T16:03:11.614683+00:00",
+      "last_updated": "2026-04-10T16:05:14.280090+00:00",
+      "access_frequency_stats": {
+        "mean": 1.6304347826086956,
+        "std": 0.6711021321927448,
+        "min": 1.0,
+        "max": 3.0
+      },
+      "resource_diversity_stats": {
+        "mean": 1.5869565217391304,
+        "std": 0.6452531338980796,
+        "min": 1.0,
+        "max": 3.0
+      },
+      "resource_entropy_stats": {
+        "mean": 0.5490901268899807,
+        "std": 0.5714720361183255,
+        "min": 0.0,
+        "max": 1.584962500721156
+      },
+      "privilege_drift_stats": {
+        "mean": 0.021739130434782608,
+        "std": 0.14583052027172538,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "typical_resources": [
+        "08:06",
+        "09:41",
+        "10:26",
+        "08:45",
+        "09:18",
+        "09:55",
+        "11:01",
+        "10:08",
+        "11:46",
+        "08:20"
+      ],
+      "typical_actions": [
+        "FILE_WRITE",
+        "LOGOFF",
+        "LOGIN",
+        "FILE_OPEN"
+      ],
+      "typical_hours": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "sample_count": 46
+    },
+    {
+      "user_id": "f932066fcbfeb22a9da2e58fa6912ca47e49a65579a86ef697b3dccbdabf438d",
+      "created_at": "2026-04-10T16:03:11.617048+00:00",
+      "last_updated": "2026-04-10T16:05:14.278108+00:00",
+      "access_frequency_stats": {
+        "mean": 1.9464285714285714,
+        "std": 1.0925011091387449,
+        "min": 1.0,
+        "max": 6.0
+      },
+      "resource_diversity_stats": {
+        "mean": 1.8214285714285714,
+        "std": 0.8682318415102299,
+        "min": 1.0,
+        "max": 4.0
+      },
+      "resource_entropy_stats": {
+        "mean": 0.696842540526549,
+        "std": 0.6699263743374105,
+        "min": 0.0,
+        "max": 1.9219280948873623
+      },
+      "privilege_drift_stats": {
+        "mean": 0.03571428571428571,
+        "std": 0.1855768722395226,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "typical_resources": [
+        "08:24",
+        "11:57",
+        "10:40",
+        "08:43",
+        "09:17",
+        "08:37",
+        "11:33",
+        "08:52",
+        "11:03",
+        "09:37"
+      ],
+      "typical_actions": [
+        "FILE_WRITE",
+        "LOGOFF",
+        "LOGIN",
+        "FILE_OPEN"
+      ],
+      "typical_hours": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "sample_count": 56
+    },
+    {
+      "user_id": "5b91f9bb5b52a198e0d748e7b2d60735303d4fd6d1470a7f7bea7481017211ce",
+      "created_at": "2026-04-10T16:03:11.618213+00:00",
+      "last_updated": "2026-04-10T16:05:14.275269+00:00",
+      "access_frequency_stats": {
+        "mean": 1.8636363636363635,
+        "std": 0.8684078715701272,
+        "min": 1.0,
+        "max": 4.0
+      },
+      "resource_diversity_stats": {
+        "mean": 1.7727272727272727,
+        "std": 0.7938295089351355,
+        "min": 1.0,
+        "max": 4.0
+      },
+      "resource_entropy_stats": {
+        "mean": 0.6778252605354935,
+        "std": 0.6372973946645382,
+        "min": 0.0,
+        "max": 2.0
+      },
+      "privilege_drift_stats": {
+        "mean": 0.045454545454545456,
+        "std": 0.20829889522526548,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "typical_resources": [
+        "09:30",
+        "10:43",
+        "08:49",
+        "09:04",
+        "08:41",
+        "08:58",
+        "10:54",
+        "11:10",
+        "11:51",
+        "08:00"
+      ],
+      "typical_actions": [
+        "FILE_WRITE",
+        "LOGOFF",
+        "LOGIN",
+        "FILE_OPEN"
+      ],
+      "typical_hours": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "sample_count": 44
+    },
+    {
+      "user_id": "c0483a6cefcf2cb9d320a0466d61f403dff4b301577ca2c81ed9a5f7d141670d",
+      "created_at": "2026-04-10T16:03:11.623047+00:00",
+      "last_updated": "2026-04-10T16:05:14.279407+00:00",
+      "access_frequency_stats": {
+        "mean": 1.7169811320754718,
+        "std": 0.710496995613688,
+        "min": 1.0,
+        "max": 3.0
+      },
+      "resource_diversity_stats": {
+        "mean": 1.679245283018868,
+        "std": 0.7209423839450114,
+        "min": 1.0,
+        "max": 3.0
+      },
+      "resource_entropy_stats": {
+        "mean": 0.6165981133164009,
+        "std": 0.6134746025441429,
+        "min": 0.0,
+        "max": 1.584962500721156
+      },
+      "privilege_drift_stats": {
+        "mean": 0.03773584905660377,
+        "std": 0.1905566969502279,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "typical_resources": [
+        "09:53",
+        "09:27",
+        "09:03",
+        "12:15",
+        "11:13",
+        "08:56",
+        "08:00",
+        "11:22",
+        "10:03",
+        "08:20"
+      ],
+      "typical_actions": [
+        "FILE_WRITE",
+        "LOGOFF",
+        "LOGIN",
+        "FILE_OPEN"
+      ],
+      "typical_hours": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sample_count": 53
+    },
+    {
+      "user_id": "f1f2b659e554f1615cba4507cb9498051d77483cd1ee146b50c271e236c33e7d",
+      "created_at": "2026-04-10T16:03:11.625501+00:00",
+      "last_updated": "2026-04-10T16:05:14.277148+00:00",
+      "access_frequency_stats": {
+        "mean": 1.849056603773585,
+        "std": 0.8102230397578825,
+        "min": 1.0,
+        "max": 4.0
+      },
+      "resource_diversity_stats": {
+        "mean": 1.7547169811320755,
+        "std": 0.7243907102057535,
+        "min": 1.0,
+        "max": 3.0
+      },
+      "resource_entropy_stats": {
+        "mean": 0.6780110850553344,
+        "std": 0.6067637953713756,
+        "min": 0.0,
+        "max": 1.584962500721156
+      },
+      "privilege_drift_stats": {
+        "mean": 0.03773584905660377,
+        "std": 0.1905566969502279,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "typical_resources": [
+        "10:15",
+        "12:25",
+        "08:35",
+        "11:08",
+        "09:29",
+        "11:57",
+        "12:01",
+        "09:51",
+        "09:21",
+        "08:07"
+      ],
+      "typical_actions": [
+        "FILE_WRITE",
+        "LOGOFF",
+        "LOGIN",
+        "FILE_OPEN"
+      ],
+      "typical_hours": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sample_count": 53
+    },
+    {
+      "user_id": "47bec1ff0cb78d2cbee07fc5534bca2561f6a922822eb5e5be544520aab35258",
+      "created_at": "2026-04-10T16:03:11.627924+00:00",
+      "last_updated": "2026-04-10T16:05:14.280396+00:00",
+      "access_frequency_stats": {
+        "mean": 1.75,
+        "std": 0.9151502608861564,
+        "min": 1.0,
+        "max": 5.0
+      },
+      "resource_diversity_stats": {
+        "mean": 1.675,
+        "std": 0.7545694136393285,
+        "min": 1.0,
+        "max": 4.0
+      },
+      "resource_entropy_stats": {
+        "mean": 0.602377785777633,
+        "std": 0.6084618590121615,
+        "min": 0.0,
+        "max": 1.9219280948873623
+      },
+      "privilege_drift_stats": {
+        "mean": 0.05,
+        "std": 0.21794494717703364,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "typical_resources": [
+        "09:30",
+        "12:35",
+        "08:57",
+        "09:56",
+        "09:54",
+        "08:51",
+        "10:36",
+        "11:12",
+        "11:37",
+        "11:52"
+      ],
+      "typical_actions": [
+        "FILE_WRITE",
+        "LOGOFF",
+        "LOGIN",
+        "FILE_OPEN"
+      ],
+      "typical_hours": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sample_count": 40
+    },
+    {
+      "user_id": "9f07be1a763d170f9e24ff54966820d035749cfd5a5448d3177fef15403550c6",
+      "created_at": "2026-04-10T16:03:11.631320+00:00",
+      "last_updated": "2026-04-10T16:05:14.267167+00:00",
+      "access_frequency_stats": {
+        "mean": 1.5384615384615385,
+        "std": 0.7457969011409739,
+        "min": 1.0,
+        "max": 4.0
+      },
+      "resource_diversity_stats": {
+        "mean": 1.4615384615384615,
+        "std": 0.5925241029892996,
+        "min": 1.0,
+        "max": 3.0
+      },
+      "resource_entropy_stats": {
+        "mean": 0.4338860043289778,
+        "std": 0.5336525106074046,
+        "min": 0.0,
+        "max": 1.584962500721156
+      },
+      "privilege_drift_stats": {
+        "mean": 0.05128205128205128,
+        "std": 0.2205724427446827,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "typical_resources": [
+        "11:38",
+        "10:40",
+        "08:43",
+        "09:19",
+        "12:20",
+        "11:20",
+        "10:18",
+        "10:48",
+        "12:34",
+        "08:28"
+      ],
+      "typical_actions": [
+        "FILE_WRITE",
+        "LOGOFF",
+        "LOGIN",
+        "FILE_OPEN"
+      ],
+      "typical_hours": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sample_count": 39
+    },
+    {
+      "user_id": "fab024e35d9ece72608faabbd8419b2b7fac401a3b314aa4d42f837ffd2d5475",
+      "created_at": "2026-04-10T16:03:11.633258+00:00",
+      "last_updated": "2026-04-10T16:05:14.265766+00:00",
+      "access_frequency_stats": {
+        "mean": 1.62,
+        "std": 0.66,
+        "min": 1.0,
+        "max": 3.0
+      },
+      "resource_diversity_stats": {
+        "mean": 1.52,
+        "std": 0.64,
+        "min": 1.0,
+        "max": 3.0
+      },
+      "resource_entropy_stats": {
+        "mean": 0.4851629167387823,
+        "std": 0.5678474965109337,
+        "min": 0.0,
+        "max": 1.584962500721156
+      },
+      "privilege_drift_stats": {
+        "mean": 0.04,
+        "std": 0.19595917942265428,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "typical_resources": [
+        "09:57",
+        "12:46",
+        "10:22",
+        "08:08",
+        "12:13",
+        "09:32",
+        "11:33",
+        "08:55",
+        "11:53",
+        "10:38"
+      ],
+      "typical_actions": [
+        "FILE_WRITE",
+        "LOGOFF",
+        "LOGIN",
+        "FILE_OPEN"
+      ],
+      "typical_hours": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sample_count": 50
+    }
+  ],
+  "saved_at": "2026-04-10T16:05:14.769802+00:00"
+}

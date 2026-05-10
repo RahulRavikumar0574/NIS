@@ -1,0 +1,15 @@
+# Core dependencies for the Insider Threat Predictor project.
+#
+# Versions are intentionally left unpinned here; they can be frozen later
+# once the environment is finalized.
+
+numpy
+pandas
+scikit-learn
+streamlit
+streamlit-autorefresh
+watchdog
+plotly
+
+cryptography
+
